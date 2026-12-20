@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -7,10 +6,59 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;1,500&display=swap');
 :root{--paper:#f1f0ec;--ink:#191919;--muted:#a7a6a1;--red:#ed334b;--line:#d9d7d0}*{box-sizing:border-box}body{margin:0;background:#deddd8;color:var(--ink);font-family:'DM Mono',monospace;display:grid;place-items:center;min-height:100svh;padding:18px}.phone{transition:background-color 2.8s ease,color 2.8s ease;width:min(100%,430px);height:min(900px,calc(100svh - 36px));min-height:580px;border:1px solid #bdbbb5;border-radius:34px;background:var(--paper);overflow:hidden;position:relative;box-shadow:0 22px 70px #0002;display:flex;flex-direction:column}.top{transition:background-color 2.8s ease,color 2.8s ease;border-color:var(--line);height:74px;flex:none;padding:21px 22px 12px;display:flex;align-items:center;gap:18px;background:var(--paper);z-index:2}.brand{font:500 28px 'Playfair Display',serif;letter-spacing:-1.5px}.brand i{color:var(--red);font-style:normal}.stats{display:flex;align-items:center;gap:13px;font-size:12px;white-space:nowrap}.stats #goal{font-size:9px;color:#8c8b85;letter-spacing:.02em}.night .stats #goal{color:#aaa}.stat b{font-weight:500}.lives{color:var(--red);letter-spacing:2px}.actions{margin-left:auto;display:flex;gap:13px}.ico{border:0;background:none;color:inherit;padding:4px;cursor:pointer;font-size:17px;line-height:1}.stage{transition:background-color 2.8s ease;position:relative;flex:1;min-height:0;background:var(--paper);overflow:hidden;touch-action:none}.stage canvas{width:100%;height:100%;display:block}.hint{transition:color 2.8s ease;position:absolute;bottom:18px;left:10px;right:10px;text-align:center;color:#777;font-size:9px;line-height:1.7;white-space:pre-line;pointer-events:none;letter-spacing:.035em;text-shadow:0 1px 3px #f1f0ec99}.overlay{transition:background-color 2.8s ease,color 2.8s ease;position:absolute;inset:0;display:grid;place-items:center;background:#f1f0eced;z-index:3;padding:28px;text-align:center}.panel{width:100%;max-width:300px}.eyebrow{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-bottom:16px}.panel h1{font:500 43px 'Playfair Display',serif;margin:0 0 10px;line-height:1.05}.panel h1 em{color:var(--red);font-style:italic}.panel p{font-size:11px;line-height:1.8;color:#777;margin:0 auto 25px;max-width:250px}.primary{border:0;background:var(--ink);color:white;padding:15px 25px;border-radius:4px;font:11px 'DM Mono';letter-spacing:.08em;text-transform:uppercase;cursor:pointer;width:100%}.secondary{background:transparent;color:var(--ink);border:1px solid var(--line);margin-top:9px}.summary{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--red);border-radius:5px;margin:22px 0;padding:13px 5px}.summary small{display:block;color:#999;font-size:8px;letter-spacing:.1em;margin-bottom:7px}.summary strong{font-size:18px;font-weight:400}.summary strong span{font-size:10px}.bottom{transition:background-color 2.8s ease,color 2.8s ease;height:14px;flex:none;background:var(--paper);display:flex;align-items:center;justify-content:center;color:#aaa;font-size:8px;letter-spacing:.13em}.bottom:before{content:'';height:1px;background:var(--line);width:100%;position:absolute;bottom:13px}.mobile-controls{display:none;position:absolute;bottom:18px;left:18px;right:18px;justify-content:space-between;pointer-events:none}.mobile-controls button{pointer-events:auto;border:1px solid #bbb8;background:#f1f0ece8;border-radius:50%;width:54px;height:54px;font-size:22px;color:#333;box-shadow:0 3px 12px #0001}.night{--paper:#171717;--ink:#f1f0ec;--muted:#929292;--line:#333;color:var(--ink)}.night .top,.night .bottom{background:#171717;color:#f1f0ec}.night .brand,.night .stats,.night .ico{color:#f1f0ec}.night .brand i{color:var(--red)}.night .stage{background:#171717}.night .hint{color:#858585}.night .overlay{background:#171717ed;color:#f1f0ec}.night .panel p,.night .summary small{color:#aaa}.night .mobile-controls button{background:#222;color:#eee;border-color:#444}.night .primary{background:#eee;color:#111}.night .secondary{color:#eee;border-color:#444}
 @media(max-width:520px){body{padding:0;background:var(--paper)}.phone{width:100%;height:100svh;min-height:0;border:0;border-radius:0;box-shadow:none}.top{height:66px;padding:17px 17px 10px;gap:11px}.brand{font-size:24px}.stats{gap:9px;font-size:10px}.actions{gap:7px}.mobile-controls{display:flex}.hint{bottom:83px;font-size:8px;left:6px;right:6px}}
+
+.gear-button{font-size:18px;color:var(--red)!important}
+.gear-panel{width:min(100%,340px);max-height:calc(100% - 12px);overflow:auto;text-align:left;padding:2px 3px 8px;scrollbar-width:thin}
+.gear-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:18px}
+.gear-head h2{font:500 34px 'Playfair Display',serif;line-height:1;margin:0}
+.gear-head p{font-size:9px;line-height:1.6;color:#85847e;margin:7px 0 0}
+.gear-close{border:1px solid var(--line);background:transparent;color:inherit;border-radius:50%;width:32px;height:32px;font:18px 'DM Mono';cursor:pointer;flex:none}
+.gear-section{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#8b8982;margin:17px 0 9px}
+.gear-styles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.gear-style{border:1px solid var(--line);border-radius:5px;background:transparent;color:inherit;padding:10px;text-align:left;cursor:pointer;min-height:73px}
+.gear-style.selected{border:1.5px solid var(--red);background:#ed334b0b}
+.gear-style strong{display:block;font:500 12px 'DM Mono';margin-bottom:5px}
+.gear-style span{display:block;color:#888;font-size:8px;line-height:1.5}
+.gear-colors{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px 9px;padding:5px 3px 8px}
+.gear-swatch{width:31px;height:31px;border:2px solid transparent;border-radius:50%;background:var(--swatch);cursor:pointer;position:relative;box-shadow:inset 0 0 0 1px #0002}
+.gear-swatch.selected{outline:1.5px solid var(--red);outline-offset:3px}
+.gear-swatch.selected:after{content:'✓';position:absolute;inset:0;display:grid;place-items:center;color:white;text-shadow:0 1px 3px #000;font-size:13px}
+.gear-actions{display:flex;gap:8px;margin-top:20px}
+.gear-actions button{flex:1}
+.night .gear-head p,.night .gear-style span,.night .gear-section{color:#aaa}
+.night .gear-style.selected{background:#ed334b18}
 </style></head>
-<body><main class="phone" id="phone"><header class="top"><div class="brand">Slope<i>.</i></div><div class="stats"><span id="distance">0 m</span><span id="goal">CP 250m</span><span>★ <b id="score">0</b></span><span>⚑ <b id="flags">0</b></span></div><div class="actions"><button class="ico" id="sound" aria-label="Toggle sound">♬</button><button class="ico" id="pause" aria-label="Pause">Ⅱ</button></div></header><section class="stage" id="stage"><canvas id="game"></canvas><div class="hint" id="hint">PC: ← → / A D to steer · SPACE to jump<br>MOBILE: Drag to steer · Tap to jump</div><div class="mobile-controls"><button id="left" aria-label="Steer left">‹</button><button id="right" aria-label="Steer right">›</button></div><div class="overlay" id="overlay"><div class="panel"><div class="eyebrow">A little downhill escape</div><h1>Find your<br><em>line.</em></h1><p>Keep your balance, collect the flags and see how far the mountain takes you.</p><button class="primary" id="start">Start your run</button><button class="primary secondary" id="how">How to play</button></div></div></section><footer class="bottom">TAKE THE LONG WAY DOWN</footer></main>
+<body><main class="phone" id="phone"><header class="top"><div class="brand">Slope<i>.</i></div><div class="stats"><span id="distance">0 m</span><span id="goal">CP 250m</span><span>★ <b id="score">0</b></span><span>⚑ <b id="flags">0</b></span></div><div class="actions"><button class="ico gear-button" id="gear" aria-label="Customize skier" title="Gear & style">✳</button><button class="ico" id="sound" aria-label="Toggle sound">♬</button><button class="ico" id="pause" aria-label="Pause">Ⅱ</button></div></header><section class="stage" id="stage"><canvas id="game"></canvas><div class="hint" id="hint">PC: ← → / A D to steer · SPACE to jump<br>MOBILE: Drag to steer · Tap to jump</div><div class="mobile-controls"><button id="left" aria-label="Steer left">‹</button><button id="right" aria-label="Steer right">›</button></div><div class="overlay" id="overlay"><div class="panel"><div class="eyebrow">A little downhill escape</div><h1>Find your<br><em>line.</em></h1><p>Keep your balance, collect the flags and see how far the mountain takes you.</p><button class="primary" id="start">Start your run</button><button class="primary secondary" id="how">How to play</button><button class="primary secondary" id="titleGear">Gear & style</button></div></div></section><footer class="bottom">TAKE THE LONG WAY DOWN</footer></main>
 <script>
-(()=>{'use strict';const canvas=document.getElementById('game'),ctx=canvas.getContext('2d'),stage=document.getElementById('stage'),overlay=document.getElementById('overlay'),phone=document.getElementById('phone');const $=id=>document.getElementById(id);let W=0,H=0,raf=0,last=0,playing=false,paused=false,over=false,night=false,nightMix=0,heartPop=0,sound=true,dist=0,flags=0,score=0,lives=3,best=Number(localStorage.getItem('slope-best')||0),speed=155,checkpoint=250,checkpointSavedDist=0,checkpointFlash=0,checkpointGates=[],checkpointGateSaved=null,pointPopups=[],stageLevel=1,player={x:0,y:0,vx:0,air:0,airTime:0,tilt:0},objects=[],forestTrees=[],tracks=[],spawn=0,keys={},touchDir=0,dragActive=false,dragTargetX=0,pointerStartX=0,pointerStartY=0,pointerMoved=false,elapsed=0,audioCtx=null,musicNodes=[],musicTimer=null,musicStep=0,crash=null,crashTimer=0,crashResolved=false,combo=0,trickAwarded=false,weather='sunny',weatherTimer=10+Math.random()*12,weatherFlash=0,snowflakes=[],aurora=null,weatherLabelTimer=0,weatherDuration=25,weatherAge=0,weatherVisualAlpha=0,lastObstacleType='',campAnchor=0,campTime=0,campHeat=0,reactiveJumps=0,lastJumpAt=-10,weatherEvents=0;
+(()=>{'use strict';const canvas=document.getElementById('game'),ctx=canvas.getContext('2d'),stage=document.getElementById('stage'),overlay=document.getElementById('overlay'),phone=document.getElementById('phone');const $=id=>document.getElementById(id);const gearStyles=[
+{id:'alpine',name:'Alpine shell',desc:'Technical shell, seam mapping and storm cuffs.'},
+{id:'puffer',name:'Mountain puffer',desc:'Chunky insulated baffles and a warm collar.'},
+{id:'race',name:'Race suit',desc:'Aerodynamic panels and sharp speed striping.'},
+{id:'freeride',name:'Freeride',desc:'Oversized jacket, utility pockets and loose fit.'},
+{id:'patrol',name:'Mountain patrol',desc:'Rescue jacket with high-visibility details.'},
+{id:'expedition',name:'Expedition',desc:'Heavy-duty layers, reinforced shoulders.'},
+{id:'softshell',name:'Softshell',desc:'Close fit with articulated contrast panels.'},
+{id:'varsity',name:'Snow varsity',desc:'Retro colour blocking and athletic trim.'},
+{id:'stealth',name:'Stealth tech',desc:'Dark technical kit with subtle reflective marks.'},
+{id:'powder',name:'Powder anorak',desc:'Pullover cut, large front pouch and hood.'}
+];const gearColors=[
+{name:'Signal red',base:'#ef394d',dark:'#a92338',light:'#ff8790',hat:'#d72e47',scarf:'#ed5365'},
+{name:'Glacier blue',base:'#328ca8',dark:'#18536b',light:'#80d1e2',hat:'#17647d',scarf:'#b4e9ef'},
+{name:'Pine green',base:'#347b59',dark:'#194c38',light:'#80bd91',hat:'#245d43',scarf:'#a8d4ae'},
+{name:'Sunset orange',base:'#ed873d',dark:'#9e4b24',light:'#ffc078',hat:'#c85d2b',scarf:'#ffd0a1'},
+{name:'Lavender',base:'#9276c4',dark:'#57427e',light:'#c4b0ec',hat:'#6e559d',scarf:'#e0d4fa'},
+{name:'Midnight',base:'#34445f',dark:'#1b263a',light:'#788eae',hat:'#25334b',scarf:'#9eb4d3'},
+{name:'Snow white',base:'#dce5e8',dark:'#879da7',light:'#ffffff',hat:'#9fb8c2',scarf:'#edf5f5'},
+{name:'Lime frost',base:'#a5b83f',dark:'#596a20',light:'#d9e77a',hat:'#748629',scarf:'#e7f1a1'},
+{name:'Arctic teal',base:'#20a89d',dark:'#12645f',light:'#8be8d9',hat:'#147b76',scarf:'#b8fff0'},
+{name:'Berry',base:'#a73569',dark:'#632342',light:'#ef8db8',hat:'#81294f',scarf:'#ffc0d7'},
+{name:'Cobalt',base:'#315ed0',dark:'#1c347d',light:'#8eafff',hat:'#2445a1',scarf:'#c1d0ff'},
+{name:'Golden hour',base:'#d8a52e',dark:'#876016',light:'#ffe08a',hat:'#a77a1c',scarf:'#fff0b8'},
+{name:'Stone grey',base:'#777f87',dark:'#3d454d',light:'#c4ccd2',hat:'#505b65',scarf:'#e1e6e9'},
+{name:'Coral reef',base:'#e87568',dark:'#9e3f45',light:'#ffb6a4',hat:'#bd514e',scarf:'#ffdbca'},
+{name:'Violet storm',base:'#6249a7',dark:'#35245f',light:'#a995ed',hat:'#49347f',scarf:'#d4c8ff'},
+{name:'Black ice',base:'#202b37',dark:'#0d141d',light:'#647d91',hat:'#121c28',scarf:'#a7bdca'}
+];let outfitStyle=localStorage.getItem('slope-outfit-style')||'alpine',outfitColor=localStorage.getItem('slope-outfit-color')||'Signal red';let W=0,H=0,raf=0,last=0,playing=false,paused=false,over=false,night=false,nightMix=0,heartPop=0,sound=true,dist=0,flags=0,score=0,lives=3,best=Number(localStorage.getItem('slope-best')||0),speed=155,checkpoint=250,checkpointSavedDist=0,checkpointFlash=0,checkpointGates=[],checkpointGateSaved=null,pointPopups=[],stageLevel=1,player={x:0,y:0,vx:0,air:0,airTime:0,tilt:0},objects=[],forestTrees=[],tracks=[],spawn=0,keys={},touchDir=0,dragActive=false,dragTargetX=0,pointerStartX=0,pointerStartY=0,pointerMoved=false,elapsed=0,audioCtx=null,musicNodes=[],musicTimer=null,musicStep=0,crash=null,crashTimer=0,crashResolved=false,combo=0,trickAwarded=false,weather='sunny',weatherTimer=10+Math.random()*12,weatherFlash=0,snowflakes=[],aurora=null,weatherLabelTimer=0,weatherDuration=25,weatherAge=0,weatherVisualAlpha=0,lastObstacleType='',campAnchor=0,campTime=0,campHeat=0,reactiveJumps=0,lastJumpAt=-10,weatherEvents=0;
 const mixHex=(a,b,t)=>{const n=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));const A=n(a),B=n(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('')};
 const palette=()=>({bg:mixHex('#f1f0ec','#171717',nightMix),tree:mixHex('#315f43','#f1f0ec',nightMix),rock:mixHex('#aaa9a3','#777777',nightMix),track:mixHex('#d8d6d0','#444444',nightMix),red:'#ed334b',text:mixHex('#777777','#c8c8c8',nightMix)});
 function resize(){const r=stage.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;canvas.width=Math.round(W*d);canvas.height=Math.round(H*d);ctx.setTransform(d,0,0,d,0,0);if(!player.x)player.x=W/2;player.y=H*.40;dragTargetX=player.x}new ResizeObserver(resize).observe(stage);resize();
@@ -450,7 +498,7 @@ function update(dt){
   elapsed+=dt;updateWeather(dt);updateWeatherAmbience();
   if(crash){
     crashTimer+=dt;
-    if(crashTimer>1.85&&!crashResolved){
+    if(crashTimer>crashDuration(crash)&&!crashResolved){
       crashResolved=true;lives--;heartPop=1;
       if(lives<=0){end();return}
       // Return to the most recently cleared checkpoint, as a true save point.
@@ -593,7 +641,7 @@ function skier(x,y,tilt,air){
   const carve=Math.sin(phase*.34)*.35, breathing=Math.sin(phase*.42)*.12, armSwing=Math.sin(phase*.48+.35)*.28, counterSwing=Math.sin(phase*.48+Math.PI*.82)*.28, legSwing=Math.sin(phase*.38)*.18+lean*.65+(air>0?Math.sin((1-air)*Math.PI)*1.2:0), polePlant=.5+Math.sin(phase*.32+1.1)*.06;
   const shoulderL={x:-5.2+breathing*.55+carve*.45,y:-14+Math.sin(phase*.42)*.12}, shoulderR={x:5.2-breathing*.55-carve*.45,y:-14-Math.sin(phase*.42)*.12};
   ctx.save();ctx.translate(x,y-air*24+Math.sin(phase*.45)*.18);ctx.scale(1,1+(air>0?Math.sin(air*Math.PI)*.035:0));ctx.rotate(tilt*.58+carve*.012);
-  const skin='#e9b99f', jacket='#ef394d', jacketDark='#b92439', jacketLight='#ff7780';
+  const skin='#e9b99f', gear=gearColors.find(c=>c.name===outfitColor)||gearColors[0], jacket=gear.base, jacketDark=gear.dark, jacketLight=gear.light;
   // Soft contact shadow and faint ski spray.
   ctx.save();ctx.globalAlpha=.15;ctx.fillStyle='#25374b';ctx.beginPath();ctx.ellipse(0,22,10,3.2,0,0,Math.PI*2);ctx.fill();ctx.restore();
   ctx.globalAlpha=.2;ctx.fillStyle='#fff';ctx.beginPath();ctx.ellipse(-8,18,2.1,4,-.35,0,Math.PI*2);ctx.ellipse(8,18,2.1,4,.35,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1;
@@ -616,6 +664,9 @@ function skier(x,y,tilt,air){
   // Red jacket arms, rounded at shoulder, elbow and glove.
   ctx.lineCap='round';ctx.strokeStyle=jacketDark;ctx.lineWidth=4.8;ctx.beginPath();ctx.moveTo(shoulderL.x,shoulderL.y);ctx.quadraticCurveTo(leftA,-10+breathing*.8,leftHand.x,leftHand.y);ctx.moveTo(shoulderR.x,shoulderR.y);ctx.quadraticCurveTo(rightA,-10-breathing*.8,rightHand.x,rightHand.y);ctx.stroke();
   ctx.strokeStyle=jacket;ctx.lineWidth=3.3;ctx.beginPath();ctx.moveTo(shoulderL.x,shoulderL.y);ctx.quadraticCurveTo(leftA,-10+breathing*.8,leftHand.x,leftHand.y);ctx.moveTo(shoulderR.x,shoulderR.y);ctx.quadraticCurveTo(rightA,-10-breathing*.8,rightHand.x,rightHand.y);ctx.stroke();
+  if(outfitStyle==='puffer'){ctx.strokeStyle=jacketLight;ctx.globalAlpha=.8;ctx.lineWidth=.65;ctx.beginPath();ctx.moveTo(shoulderL.x,-12);ctx.quadraticCurveTo(leftA,-8,leftHand.x,-3);ctx.moveTo(shoulderR.x,-12);ctx.quadraticCurveTo(rightA,-8,rightHand.x,-3);ctx.stroke();ctx.globalAlpha=1}
+  if(outfitStyle==='race'){ctx.strokeStyle='#f7f5ed';ctx.lineWidth=1.15;ctx.beginPath();ctx.moveTo(shoulderL.x,-14);ctx.lineTo(leftHand.x,-4);ctx.moveTo(shoulderR.x,-14);ctx.lineTo(rightHand.x,-4);ctx.stroke()}
+
   // Shoulder caps and elbow joints visibly articulate even when the skier is travelling straight.
   ctx.fillStyle=jacketLight;ctx.beginPath();ctx.arc(shoulderL.x,shoulderL.y,2.65,0,Math.PI*2);ctx.arc(shoulderR.x,shoulderR.y,2.65,0,Math.PI*2);ctx.fill();ctx.fillStyle=jacketDark;ctx.beginPath();ctx.arc(leftA*.58, -11+breathing*.45,1.8,0,Math.PI*2);ctx.arc(rightA*.58,-11-breathing*.45,1.8,0,Math.PI*2);ctx.fill();
   // Clearly shaped dark ski gloves with cuff seams, thumb bumps and pole grips.
@@ -628,12 +679,61 @@ function skier(x,y,tilt,air){
     ctx.fillStyle='#344d5b';ctx.beginPath();ctx.ellipse(2.2,.1,1.05,1.65,-.45,0,Math.PI*2);ctx.fill();
     ctx.restore();
   }
-  // Jacket torso, shaped shoulders, waist and subtle stitched panel details.
-  const coat=ctx.createLinearGradient(-8,-18,8,3);coat.addColorStop(0,jacketLight);coat.addColorStop(.32,jacket);coat.addColorStop(1,jacketDark);
-  ctx.fillStyle='#9f2034';ctx.beginPath();ctx.moveTo(-4.3,-18);ctx.quadraticCurveTo(-9,-18,-8.3,-11);ctx.lineTo(-6.1,1);ctx.quadraticCurveTo(0,4,6.1,1);ctx.lineTo(8.3,-11);ctx.quadraticCurveTo(9,-18,4.3,-18);ctx.closePath();ctx.fill();
-  ctx.fillStyle=coat;ctx.beginPath();ctx.moveTo(-3.8,-18);ctx.quadraticCurveTo(-7.8,-18,-7.2,-11);ctx.lineTo(-5.2,.5);ctx.quadraticCurveTo(0,2.8,5.2,.5);ctx.lineTo(7.2,-11);ctx.quadraticCurveTo(7.8,-18,3.8,-18);ctx.closePath();ctx.fill();
-  ctx.strokeStyle='#ff9aa0';ctx.globalAlpha=.75;ctx.lineWidth=.55;ctx.beginPath();ctx.moveTo(0,-15);ctx.lineTo(0,0);ctx.moveTo(-5.5,-12);ctx.lineTo(-4.3,-7);ctx.moveTo(5.5,-12);ctx.lineTo(4.3,-7);ctx.stroke();ctx.globalAlpha=1;
-  ctx.fillStyle='#f5d9d6';ctx.fillRect(-.45,-14, .9,11);ctx.fillStyle='#a51f35';ctx.fillRect(-6,-5,2,1.2);ctx.fillRect(4,-5,2,1.2);ctx.strokeStyle='#ff9ba3';ctx.lineWidth=.6;ctx.beginPath();ctx.moveTo(-6.4,-10);ctx.quadraticCurveTo(-8,-6,-5.2,-3);ctx.moveTo(6.4,-10);ctx.quadraticCurveTo(8,-6,5.2,-3);ctx.stroke();
+  // Jacket silhouette and construction vary by the selected clothing type.
+  const jacketWidth=['puffer','expedition'].includes(outfitStyle)?9.2:['freeride','powder','patrol'].includes(outfitStyle)?10.1:['race','softshell','stealth'].includes(outfitStyle)?7.5:outfitStyle==='varsity'?9:8.3;
+  const coat=ctx.createLinearGradient(-jacketWidth,-18,jacketWidth,3);coat.addColorStop(0,jacketLight);coat.addColorStop(.32,jacket);coat.addColorStop(1,jacketDark);
+  ctx.fillStyle=jacketDark;ctx.beginPath();ctx.moveTo(-4.3,-18);ctx.quadraticCurveTo(-jacketWidth,-18,-jacketWidth,-10);ctx.lineTo(-6.1,1);ctx.quadraticCurveTo(0,4,6.1,1);ctx.lineTo(jacketWidth,-10);ctx.quadraticCurveTo(jacketWidth,-18,4.3,-18);ctx.closePath();ctx.fill();
+  ctx.fillStyle=coat;ctx.beginPath();ctx.moveTo(-3.8,-18);ctx.quadraticCurveTo(-jacketWidth+1,-18,-jacketWidth+1,-10);ctx.lineTo(-5.2,.5);ctx.quadraticCurveTo(0,2.8,5.2,.5);ctx.lineTo(jacketWidth-1,-10);ctx.quadraticCurveTo(jacketWidth-1,-18,3.8,-18);ctx.closePath();ctx.fill();
+  if(outfitStyle==='puffer'){
+    ctx.strokeStyle=jacketLight;ctx.globalAlpha=.75;ctx.lineWidth=.65;
+    for(const yy of [-14,-10,-6,-2]){ctx.beginPath();ctx.moveTo(-6.3,yy);ctx.quadraticCurveTo(0,yy+1,6.3,yy);ctx.stroke()}
+    ctx.globalAlpha=1;
+  }else if(outfitStyle==='race'){
+    ctx.fillStyle='#f7f5ed';ctx.beginPath();ctx.moveTo(-1.1,-17);ctx.lineTo(1.1,-17);ctx.lineTo(3.1,1);ctx.lineTo(1.1,2);ctx.closePath();ctx.fill();
+    ctx.fillStyle=jacketDark;ctx.fillRect(-5,-7,10,1.3);
+  }else if(outfitStyle==='freeride'){
+    ctx.fillStyle=jacketLight;ctx.globalAlpha=.85;ctx.fillRect(-5.7,-12,2.2,3);ctx.fillRect(3.5,-12,2.2,3);ctx.globalAlpha=1;
+    ctx.strokeStyle=jacketDark;ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(-6,-4);ctx.lineTo(6,-4);ctx.stroke();
+  }else{
+    ctx.strokeStyle=jacketLight;ctx.globalAlpha=.75;ctx.lineWidth=.55;ctx.beginPath();ctx.moveTo(0,-15);ctx.lineTo(0,0);ctx.moveTo(-5.5,-12);ctx.lineTo(-4.3,-7);ctx.moveTo(5.5,-12);ctx.lineTo(4.3,-7);ctx.stroke();ctx.globalAlpha=1;
+  }
+  // Signature construction details for each jacket silhouette.
+  if(outfitStyle==='patrol'){
+    ctx.fillStyle='#f5e9d1';ctx.fillRect(-7.1,-15,14.2,2.5);
+    ctx.fillStyle='#f2c84b';ctx.fillRect(-7.4,-12,2.1,5);ctx.fillRect(5.3,-12,2.1,5);
+    ctx.fillStyle='#243b43';ctx.fillRect(-3.3,-7,6.6,3.2);
+    ctx.strokeStyle='#fff0bd';ctx.lineWidth=.65;ctx.beginPath();ctx.moveTo(-6,-16);ctx.lineTo(-3,-16);ctx.moveTo(3,-16);ctx.lineTo(6,-16);ctx.stroke();
+  }else if(outfitStyle==='expedition'){
+    ctx.fillStyle=jacketDark;ctx.beginPath();ctx.moveTo(-7.2,-17);ctx.lineTo(-4.2,-18.5);ctx.lineTo(-2.5,-12);ctx.lineTo(-6,-10);ctx.closePath();ctx.fill();
+    ctx.beginPath();ctx.moveTo(7.2,-17);ctx.lineTo(4.2,-18.5);ctx.lineTo(2.5,-12);ctx.lineTo(6,-10);ctx.closePath();ctx.fill();
+    ctx.strokeStyle=jacketLight;ctx.lineWidth=.75;ctx.strokeRect(-6.2,-8,3.1,3.1);ctx.strokeRect(3.1,-8,3.1,3.1);
+    ctx.fillStyle=jacketLight;ctx.fillRect(-1.2,-18,2.4,2.2);
+  }else if(outfitStyle==='softshell'){
+    ctx.strokeStyle=jacketLight;ctx.lineWidth=1.05;ctx.beginPath();ctx.moveTo(-6.5,-15);ctx.lineTo(-3.8,-9);ctx.lineTo(-5.1,-2);ctx.moveTo(6.5,-15);ctx.lineTo(3.8,-9);ctx.lineTo(5.1,-2);ctx.stroke();
+    ctx.fillStyle=jacketDark;ctx.fillRect(-1.6,-8,3.2,1.1);
+    ctx.fillStyle=jacketLight;ctx.fillRect(-6.7,-3,2.4,1);ctx.fillRect(4.3,-3,2.4,1);
+  }else if(outfitStyle==='varsity'){
+    ctx.fillStyle='#f4eee1';ctx.fillRect(-7.8,-17,2.2,7);ctx.fillRect(5.6,-17,2.2,7);
+    ctx.strokeStyle='#f4eee1';ctx.lineWidth=1.1;ctx.beginPath();ctx.moveTo(-7,-4);ctx.lineTo(7,-4);ctx.stroke();
+    ctx.fillStyle=jacketDark;ctx.beginPath();ctx.arc(0,-11,2.1,0,Math.PI*2);ctx.fill();
+    ctx.fillStyle=jacketLight;ctx.font='bold 2.5px sans-serif';ctx.textAlign='center';ctx.fillText('S',0,-10.1);
+  }else if(outfitStyle==='stealth'){
+    ctx.strokeStyle=jacketLight;ctx.globalAlpha=.9;ctx.lineWidth=.45;
+    ctx.beginPath();ctx.moveTo(-6.5,-15);ctx.lineTo(-3.8,-12);ctx.lineTo(-5.2,-5);ctx.moveTo(6.5,-15);ctx.lineTo(3.8,-12);ctx.lineTo(5.2,-5);ctx.stroke();
+    ctx.fillStyle=jacketLight;ctx.fillRect(-.35,-16,.7,13);ctx.globalAlpha=1;
+  }else if(outfitStyle==='powder'){
+    ctx.fillStyle=jacketDark;ctx.beginPath();ctx.roundRect(-5.2,-9.5,10.4,6.3,1.5);ctx.fill();
+    ctx.strokeStyle=jacketLight;ctx.lineWidth=.65;ctx.beginPath();ctx.moveTo(-4.2,-8.2);ctx.lineTo(4.2,-8.2);ctx.moveTo(-3.8,-4.8);ctx.lineTo(3.8,-4.8);ctx.stroke();
+    ctx.fillStyle=jacketLight;ctx.fillRect(-1.2,-18,2.4,2.2);
+  }
+  if(['puffer','expedition'].includes(outfitStyle)){
+    ctx.strokeStyle=jacketLight;ctx.globalAlpha=.55;ctx.lineWidth=.45;
+    for(const x of [-4.5,0,4.5]){ctx.beginPath();ctx.moveTo(x,-16);ctx.lineTo(x,-2);ctx.stroke()}
+    ctx.globalAlpha=1;
+  }
+  ctx.fillStyle=outfitStyle==='snow'? '#f5f8f8' : jacketLight;ctx.fillRect(-.45,-14,.9,11);
+  ctx.fillStyle=jacketDark;ctx.fillRect(-6,-5,2,1.2);ctx.fillRect(4,-5,2,1.2);
+  ctx.strokeStyle=jacketLight;ctx.lineWidth=.6;ctx.beginPath();ctx.moveTo(-6.4,-10);ctx.quadraticCurveTo(-8,-6,-5.2,-3);ctx.moveTo(6.4,-10);ctx.quadraticCurveTo(8,-6,5.2,-3);ctx.stroke();
   // Front-facing face, visible eyes, knit ski hat, goggles and a wind-moving scarf.
   const headTurn=lean*.28+Math.sin(phase*.32)*.12;
   ctx.save();ctx.translate(headTurn,0);
@@ -642,107 +742,122 @@ function skier(x,y,tilt,air){
   ctx.fillStyle='#fff4e9';ctx.beginPath();ctx.ellipse(-1.65,-22.3,1.05,.8,0,0,Math.PI*2);ctx.ellipse(1.55,-22.3,1.05,.8,0,0,Math.PI*2);ctx.fill();
   ctx.fillStyle='#263b49';ctx.beginPath();ctx.arc(-1.45+Math.sin(phase*.45)*.18,-22.25,.42,0,Math.PI*2);ctx.arc(1.72+Math.sin(phase*.45)*.18,-22.25,.42,0,Math.PI*2);ctx.fill();
   ctx.strokeStyle='#704b42';ctx.lineWidth=.45;ctx.beginPath();ctx.moveTo(-2.5,-23.35);ctx.lineTo(-.8,-23.55);ctx.moveTo(.7,-23.55);ctx.lineTo(2.4,-23.35);ctx.stroke();
-  const hat=ctx.createLinearGradient(-5,-32,5,-23);hat.addColorStop(0,'#f36b78');hat.addColorStop(.5,'#d72e47');hat.addColorStop(1,'#8f1f35');
+  const hat=ctx.createLinearGradient(-5,-32,5,-23);hat.addColorStop(0,gear.light);hat.addColorStop(.5,gear.hat);hat.addColorStop(1,gear.dark);
   ctx.fillStyle=hat;ctx.beginPath();ctx.moveTo(-5,-25);ctx.quadraticCurveTo(-6,-34,0,-34.5);ctx.quadraticCurveTo(6,-34,5,-25);ctx.closePath();ctx.fill();
-  ctx.fillStyle='#f4a0a5';ctx.beginPath();ctx.roundRect(-5,-27,10,2.4,1);ctx.fill();ctx.fillStyle='#ffe1df';ctx.beginPath();ctx.arc(0,-34.2,1.45,0,Math.PI*2);ctx.fill();
+  ctx.fillStyle=gear.light;ctx.beginPath();ctx.roundRect(-5,-27,10,2.4,1);ctx.fill();
+  if(['freeride','powder','expedition'].includes(outfitStyle)){
+    ctx.strokeStyle=gear.dark;ctx.lineWidth=1.05;ctx.beginPath();ctx.arc(0,-26.1,5.8,Math.PI,Math.PI*2);ctx.stroke();
+    ctx.fillStyle=gear.hat;ctx.beginPath();ctx.ellipse(-4.8,-24.7,1.35,2.2,-.25,0,Math.PI*2);ctx.ellipse(4.8,-24.7,1.35,2.2,.25,0,Math.PI*2);ctx.fill();
+  }else if(outfitStyle==='race'||outfitStyle==='stealth'){
+    ctx.fillStyle=gear.dark;ctx.beginPath();ctx.ellipse(0,-29.4,5.6,2.3,0,Math.PI,Math.PI*2);ctx.fill();
+    ctx.strokeStyle=gear.light;ctx.lineWidth=.55;ctx.beginPath();ctx.moveTo(-3.5,-30);ctx.lineTo(3.5,-30);ctx.stroke();
+  }
+ctx.fillStyle='#ffe1df';ctx.beginPath();ctx.arc(0,-34.2,1.45,0,Math.PI*2);ctx.fill();
   ctx.strokeStyle='#172b3b';ctx.lineWidth=1.15;ctx.beginPath();ctx.moveTo(-5,-26.3);ctx.quadraticCurveTo(0,-28.4,5,-26.3);ctx.stroke();
   ctx.fillStyle='#18394b';ctx.beginPath();ctx.roundRect(-4.6,-27.5,9.2,3.1,1.2);ctx.fill();
   const lens=ctx.createLinearGradient(-4,-27,4,-24);lens.addColorStop(0,'#a6e2e8');lens.addColorStop(.55,'#4c9eaf');lens.addColorStop(1,'#d2f5f1');ctx.fillStyle=lens;ctx.beginPath();ctx.roundRect(-3.9,-27,7.8,2,0.8);ctx.fill();
   ctx.strokeStyle='#e5ffff';ctx.lineWidth=.45;ctx.beginPath();ctx.moveTo(-2.7,-26.7);ctx.lineTo(-.7,-25.4);ctx.stroke();
   const flutter=Math.sin(phase*1.25)*.55+Math.sin(phase*1.9)*.18;
   ctx.fillStyle='#f4d7d1';ctx.beginPath();ctx.moveTo(-4.1,-20.1);ctx.quadraticCurveTo(0,-22,4.1,-20.1);ctx.lineTo(3.7,-17.5);ctx.quadraticCurveTo(0,-16.2,-3.7,-17.5);ctx.closePath();ctx.fill();
-  ctx.fillStyle='#ed5365';ctx.beginPath();ctx.moveTo(-2.8,-18);ctx.quadraticCurveTo(1,-16.5,3.2,-18);ctx.quadraticCurveTo(6,-17+flutter,8.5,-14+flutter);ctx.quadraticCurveTo(5,-14.2+flutter,2.8,-16.5);ctx.closePath();ctx.fill();
-  ctx.strokeStyle='#ffb0b3';ctx.lineWidth=.5;ctx.beginPath();ctx.moveTo(-2,-18.2);ctx.lineTo(2.1,-17.7);ctx.stroke();
+  ctx.fillStyle=gear.scarf;ctx.beginPath();ctx.moveTo(-2.8,-18);ctx.quadraticCurveTo(1,-16.5,3.2,-18);ctx.quadraticCurveTo(6,-17+flutter,8.5,-14+flutter);ctx.quadraticCurveTo(5,-14.2+flutter,2.8,-16.5);ctx.closePath();ctx.fill();
+  ctx.strokeStyle=gear.light;ctx.lineWidth=.5;ctx.beginPath();ctx.moveTo(-2,-18.2);ctx.lineTo(2.1,-17.7);ctx.stroke();
   ctx.restore();
   ctx.restore();
 }
+function crashDuration(type){
+  return ({ditch:2.15,ice:2.35,rock:1.95,boulder:1.95,log:2.05,stump:1.95,bark:2.05,branch:1.8,snowdrift:2.3,crystal:1.9,snowman:2.2})[type]||1.95;
+}
 function ragdoll(t,type){
-  // A skier loses edge grip, drops onto one hip/shoulder, then slides and settles.
-  const duration=1.85,raw=Math.max(0,Math.min(1,t/duration));
-  const ease=raw*raw*(3-2*raw),seed=player.crashSeed||0;
-  const impact=Math.min(1,raw/.22);
-  const settle=Math.max(0,1-raw);
-  const wobble=Math.sin(raw*12+seed)*Math.exp(-raw*3.4);
-  const direction=(Math.sin(seed*2.7)>=0?1:-1);
-  let cx=player.x,cy=player.y,rot=0,slide=0,bodyDrop=0;
-  if(type==='bark'){
-    rot=direction*(.12+ease*1.02)+wobble*.13;
-    slide=direction*(3+ease*15);
-    bodyDrop=ease*11;
+  const duration=crashDuration(type),raw=Math.max(0,Math.min(1,t/duration)),seed=player.crashSeed||0;
+  const smooth=raw*raw*(3-2*raw),side=Math.sin(seed*2.7)>=0?1:-1;
+  const fade=Math.max(0,1-raw),pulse=Math.sin(Math.min(1,raw*2)*Math.PI);
+  const colors=gearColors.find(c=>c.name===outfitColor)||gearColors[0],style=outfitStyle||'alpine';
+  const jacket=colors.base,shadow=colors.dark,highlight=colors.light;
+  const wide=['puffer','expedition','freeride','powder','patrol'].includes(style)?9.6:['race','softshell','stealth'].includes(style)?7.2:8.2;
+  let dx=0,dy=0,bodyAngle=0,bodyLean=0,legPose=0,armPose=0,headLag=0,skis=0;
+  // These are intentionally different full-body motion paths, not just different amounts of the same roll.
+  if(type==='ice'){
+    dx=side*(4+smooth*30+Math.sin(raw*13+seed)*5*fade);dy=smooth*9;
+    bodyAngle=side*(.2+smooth*3.35);legPose=14*Math.sin(raw*14+seed)*fade;armPose=18*pulse;skis=1;
   }else if(type==='ditch'){
-    rot=direction*(.10+ease*.72)+wobble*.10;
-    slide=direction*(2+ease*7);
-    bodyDrop=ease*20;
+    dx=side*(2+smooth*8);dy=4+smooth*29-Math.sin(Math.min(1,raw*2)*Math.PI)*9;
+    bodyAngle=-side*(.1+smooth*.72);legPose=-17*pulse;armPose=19*pulse;bodyLean=-.85;headLag=8;
+  }else if(type==='log'||type==='bark'||type==='stump'){
+    dx=side*(smooth*18);dy=smooth*13-Math.sin(Math.min(1,raw*2)*Math.PI)*12;
+    bodyAngle=side*(smooth*2.65);legPose=22*pulse;armPose=15*pulse;bodyLean=.8;headLag=-9;skis=2;
+  }else if(type==='rock'||type==='boulder'){
+    dx=side*(smooth*22+Math.sin(raw*10+seed)*3*fade);dy=smooth*12;
+    bodyAngle=side*(smooth*1.7+Math.sin(raw*9)*.16*fade);legPose=10*pulse;armPose=21*pulse;headLag=5;
+  }else if(type==='branch'){
+    dx=-side*(smooth*10);dy=smooth*15;
+    bodyAngle=-side*(smooth*1.95);legPose=-8*pulse;armPose=-23*pulse;bodyLean=-1.1;headLag=11;
+  }else if(type==='snowdrift'){
+    dx=side*(smooth*5);dy=smooth*27;
+    bodyAngle=side*(smooth*.25);legPose=-23*pulse;armPose=24*pulse;bodyLean=-1.35;headLag=14;
+  }else if(type==='crystal'){
+    dx=side*(smooth*20+Math.sin(raw*16+seed)*5*fade);dy=smooth*8;
+    bodyAngle=side*(smooth*2.15);legPose=15*pulse;armPose=24*pulse;headLag=-4;skis=1;
+  }else if(type==='snowman'){
+    dx=side*(smooth*15+Math.sin(raw*11+seed)*4*fade);dy=smooth*8-Math.sin(Math.min(1,raw*2.2)*Math.PI)*17;
+    bodyAngle=side*(smooth*3.0);legPose=25*pulse;armPose=25*pulse;bodyLean=.4;headLag=-7;skis=2;
   }else{
-    rot=direction*(.16+ease*1.28)+wobble*.16;
-    slide=direction*(4+ease*18);
-    bodyDrop=ease*13;
+    dx=side*smooth*17;dy=smooth*14;bodyAngle=side*smooth*1.5;legPose=9*pulse;armPose=14*pulse;
   }
-  cx+=slide+Math.sin(raw*5+seed)*3*settle;
-  cy+=bodyDrop-Math.sin(Math.min(1,impact)*Math.PI)*5;
-  const armKick=(1-Math.exp(-raw*13))*Math.exp(-raw*1.6);
-  const armReach=armKick*11;
-  const legFold=Math.sin(Math.min(1,raw*1.5)*Math.PI)*4;
-  ctx.save();
-  ctx.translate(cx,cy);
-  ctx.rotate(rot);
-  // Skis release into a believable V shape and drag behind the sliding body.
-  for(const side of [-1,1]){
-    ctx.save();
-    ctx.translate(side*(4+ease*5),13+bodyDrop*.48);
-    ctx.rotate(direction*side*(.10+ease*.72)+wobble*.10);
-    ctx.fillStyle='#172b3b';ctx.beginPath();
-    ctx.moveTo(-1.6,-10);ctx.quadraticCurveTo(-2.5,4,-1.5,23);
-    ctx.quadraticCurveTo(0,26,1.5,23);ctx.quadraticCurveTo(2.5,4,1.6,-10);
-    ctx.closePath();ctx.fill();
-    ctx.strokeStyle='#c6d7df';ctx.lineWidth=.75;ctx.beginPath();
-    ctx.moveTo(-.8,-7);ctx.lineTo(-.8,22);ctx.stroke();
-    ctx.fillStyle='#dce7ec';ctx.fillRect(-2,5,4,3);
-    ctx.restore();
-  }
-  // Knees tuck unevenly as the skier rolls onto their side.
+  const cx=player.x+dx+Math.sin(raw*6+seed)*1.5*fade,cy=player.y+dy;
   const limb=(x1,y1,cx1,cy1,x2,y2,w,color)=>{
     ctx.strokeStyle=color;ctx.lineWidth=w;ctx.lineCap='round';ctx.lineJoin='round';
     ctx.beginPath();ctx.moveTo(x1,y1);ctx.quadraticCurveTo(cx1,cy1,x2,y2);ctx.stroke();
   };
-  limb(-3,3,-7-direction*legFold,11,-10-direction*2,20+bodyDrop*.55,5.2,'#263746');
-  limb(3,3,7+direction*legFold,9,10+direction*3,18+bodyDrop*.42,5.2,'#263746');
-  // Arms extend to brace against the snow, with elbows bent and hands forward.
-  limb(-5,-12,-12-direction*armReach*.55,-10+armKick*5,-17-direction*armReach,-2+armKick*5,4.5,'#b92439');
-  limb(5,-12,12-direction*armReach*.42,-8-armKick*3,17-direction*armReach*.75,1+armKick*4,4.5,'#ef394d');
-  ctx.fillStyle='#263746';
-  ctx.beginPath();
-  ctx.arc(-17-direction*armReach,-2+armKick*5,2.7,0,Math.PI*2);
-  ctx.arc(17-direction*armReach*.75,1+armKick*4,2.7,0,Math.PI*2);
-  ctx.fill();
-  // Torso compresses close to the snow rather than spinning upright.
-  ctx.fillStyle='#a92338';ctx.beginPath();ctx.moveTo(-5,-17);
-  ctx.quadraticCurveTo(-10,-17,-8,-9);ctx.lineTo(-6,4);
-  ctx.quadraticCurveTo(0,7,6,4);ctx.lineTo(8,-9);
-  ctx.quadraticCurveTo(10,-17,5,-17);ctx.closePath();ctx.fill();
-  const coat=ctx.createLinearGradient(-7,-16,7,4);
-  coat.addColorStop(0,'#ff7780');coat.addColorStop(.5,'#ef394d');coat.addColorStop(1,'#b92439');
-  ctx.fillStyle=coat;ctx.beginPath();ctx.moveTo(-4,-16);
-  ctx.quadraticCurveTo(-8,-16,-7,-9);ctx.lineTo(-5,3);
-  ctx.quadraticCurveTo(0,5,5,3);ctx.lineTo(7,-9);
-  ctx.quadraticCurveTo(8,-16,4,-16);ctx.closePath();ctx.fill();
-  // Head lags behind the shoulder roll, helmet/hat remains attached naturally.
-  ctx.save();
-  ctx.translate(-direction*(2+ease*2),-20+ease*5);
-  ctx.rotate(-rot*.24-wobble*.06);
-  ctx.fillStyle='#e9b99f';ctx.beginPath();ctx.ellipse(0,0,3.7,4.1,0,0,Math.PI*2);ctx.fill();
-  ctx.fillStyle='#ef394d';ctx.beginPath();ctx.ellipse(0,-3.5,5.5,5.7,0,0,Math.PI*2);ctx.fill();
-  ctx.fillStyle='#172c3c';ctx.fillRect(-4.8,-2.2,9.6,2);
-  ctx.restore();
-  ctx.restore();
-
-  // A short powder impact at first contact, then a low trail during the slide.
-  const puff=Math.max(0,Math.sin(Math.min(1,raw*1.4)*Math.PI))*.55;
-  ctx.save();ctx.globalAlpha=puff*.32;ctx.fillStyle='#fff';
-  for(let i=0;i<13;i++){
-    const angle=i*2.4+seed,r=5+raw*22;
-    ctx.beginPath();ctx.arc(cx+Math.cos(angle)*r,cy+Math.sin(angle)*r*.34,1.1+raw*.8,0,Math.PI*2);ctx.fill();
+  ctx.save();ctx.translate(cx,cy);ctx.rotate(bodyAngle);
+  // Ski response is obstacle-specific: cross and spin on ice, kick up in ditches,
+  // whip over logs, and splay dramatically after a bouncing snowman collision.
+  for(let i=0;i<2;i++){
+    const s=i===0?-1:1;
+    ctx.save();
+    const skiAngle=type==='ice'?s*(.9+smooth*1.45):type==='ditch'?-s*(.45+smooth*.8):type==='log'||type==='bark'||type==='stump'?s*(.2+smooth*1.15):type==='snowman'?s*(.7+smooth*.9):s*(.12+smooth*.62);
+    ctx.translate(s*(3+Math.abs(legPose)*.22),13+(type==='ditch'?-legPose*.38:legPose*.2));
+    ctx.rotate(skiAngle);
+    ctx.fillStyle='#172b3b';ctx.beginPath();ctx.moveTo(-1.7,-10);ctx.quadraticCurveTo(-2.5,5,-1.5,24);ctx.quadraticCurveTo(0,28,1.5,24);ctx.quadraticCurveTo(2.5,5,1.7,-10);ctx.closePath();ctx.fill();
+    ctx.strokeStyle='#d9e8ed';ctx.lineWidth=.75;ctx.beginPath();ctx.moveTo(-.7,-7);ctx.lineTo(-.7,24);ctx.stroke();
+    ctx.fillStyle='#a9c2cd';ctx.fillRect(-2,4,4,3);ctx.restore();
   }
+  // Legs fold in a different direction for every collision family.
+  const lk=legPose;
+  limb(-3,2,-7-side*lk*.32,9,-10-side*2,18,5.1,'#263746');
+  limb(3,2,7+side*lk*.45,8,10+side*3,17,5.1,'#263746');
+  ctx.fillStyle='#172b3b';ctx.beginPath();ctx.roundRect(-12,15,5.5,5,1.2);ctx.roundRect(7,14,5.5,5,1.2);ctx.fill();
+  // Arms brace, flail upward, or reach forward depending on impact.
+  const handY=type==='branch'||type==='snowman'?-14-armPose*.35:type==='snowdrift'?-7-armPose*.35:1+armPose*.12;
+  limb(-5,-12,-11-side*armPose*.42,handY-2,-16-side*armPose*.6,handY,4.5,shadow);
+  limb(5,-12,11+side*armPose*.38,handY-4,16+side*armPose*.58,handY+2,4.5,jacket);
+  ctx.fillStyle='#263746';ctx.beginPath();ctx.arc(-16-side*armPose*.6,handY,2.7,0,Math.PI*2);ctx.arc(16+side*armPose*.58,handY+2,2.7,0,Math.PI*2);ctx.fill();
+  // Jacket shape and selected gear palette stay consistent throughout the tumble.
+  ctx.fillStyle=shadow;ctx.beginPath();ctx.moveTo(-4,-17);ctx.quadraticCurveTo(-wide,-17,-wide,-9);ctx.lineTo(-6,4);ctx.quadraticCurveTo(0,7,6,4);ctx.lineTo(wide,-9);ctx.quadraticCurveTo(wide,-17,4,-17);ctx.closePath();ctx.fill();
+  const coat=ctx.createLinearGradient(-wide,-16,wide,5);coat.addColorStop(0,highlight);coat.addColorStop(.48,jacket);coat.addColorStop(1,shadow);
+  ctx.fillStyle=coat;ctx.beginPath();ctx.moveTo(-3.8,-16);ctx.quadraticCurveTo(-wide+1,-17,-wide+1,-9);ctx.lineTo(-5,3);ctx.quadraticCurveTo(0,5,5,3);ctx.lineTo(wide-1,-9);ctx.quadraticCurveTo(wide-1,-17,3.8,-16);ctx.closePath();ctx.fill();
+  ctx.strokeStyle=highlight;ctx.lineWidth=.7;ctx.globalAlpha=.9;
+  if(style==='puffer'||style==='expedition'){for(const yy of [-13,-9,-5,-1]){ctx.beginPath();ctx.moveTo(-6,yy);ctx.quadraticCurveTo(0,yy+1,6,yy);ctx.stroke()}}
+  else if(style==='race'||style==='stealth'){ctx.beginPath();ctx.moveTo(-1,-15);ctx.lineTo(2,3);ctx.moveTo(-5,-13);ctx.lineTo(-3,-5);ctx.stroke()}
+  else if(style==='freeride'||style==='powder'){ctx.strokeRect(-5,-8,10,4);ctx.beginPath();ctx.moveTo(-6,-14);ctx.lineTo(6,-14);ctx.stroke()}
+  else if(style==='patrol'){ctx.fillStyle='#f4e6c1';ctx.fillRect(-7,-14,14,2.2);ctx.fillStyle='#e6bd42';ctx.fillRect(-7,-10,2,4);ctx.fillRect(5,-10,2,4)}
+  else if(style==='varsity'){ctx.strokeStyle='#f4eee1';ctx.lineWidth=1.1;ctx.beginPath();ctx.moveTo(-7,-4);ctx.lineTo(7,-4);ctx.stroke()}
+  else{ctx.beginPath();ctx.moveTo(0,-14);ctx.lineTo(0,2);ctx.moveTo(-5,-12);ctx.lineTo(-4,-6);ctx.moveTo(5,-12);ctx.lineTo(4,-6);ctx.stroke()}
+  ctx.globalAlpha=1;
+  ctx.fillStyle=colors.scarf;ctx.beginPath();ctx.moveTo(-3,-18);ctx.quadraticCurveTo(0,-16,3,-18);ctx.lineTo(4,-14);ctx.quadraticCurveTo(0,-12,-4,-14);ctx.closePath();ctx.fill();
+  ctx.save();ctx.translate(-side*(2+smooth*2)+headLag*fade,-20+smooth*5);ctx.rotate(-bodyAngle*.24-headLag*.025);
+  ctx.fillStyle='#e9b99f';ctx.beginPath();ctx.ellipse(0,0,3.8,4.2,0,0,Math.PI*2);ctx.fill();
+  ctx.fillStyle=colors.hat;ctx.beginPath();ctx.ellipse(0,-3.4,5.4,5.5,0,0,Math.PI*2);ctx.fill();
+  ctx.fillStyle=colors.light;ctx.fillRect(-4.8,-3.4,9.6,1.4);
+  ctx.fillStyle='#172b3b';ctx.fillRect(-4.8,-1.4,9.6,1.9);ctx.fillStyle='#83d6e4';ctx.fillRect(-3.8,-1.1,7.6,1.2);
+  ctx.restore();ctx.restore();
+  // Different contact signatures reinforce the obstacle identity.
+  const contact=Math.max(0,Math.sin(Math.min(1,raw*2)*Math.PI));
+  ctx.save();ctx.globalAlpha=.38*contact;ctx.fillStyle='#fff';
+  const count=type==='snowdrift'?24:type==='ditch'?18:13;
+  for(let i=0;i<count;i++){const a=i*2.399+seed,r=7+raw*(type==='snowdrift'?30:22);ctx.beginPath();ctx.arc(cx+Math.cos(a)*r,cy+Math.sin(a)*r*.38,1+raw*.8,0,Math.PI*2);ctx.fill()}
+  if(type==='ice'||type==='crystal'){ctx.globalAlpha=.85*contact;ctx.strokeStyle='#b9f4ff';ctx.lineWidth=1;for(let i=0;i<9;i++){const a=i*2.4+seed,r=8+raw*18;ctx.beginPath();ctx.moveTo(cx+Math.cos(a)*r,cy+Math.sin(a)*r);ctx.lineTo(cx+Math.cos(a)*(r+5),cy+Math.sin(a)*(r+5));ctx.stroke()}}
+  if(type==='rock'||type==='boulder'||type==='stump'||type==='log'||type==='bark'){ctx.globalAlpha=.42*contact;ctx.fillStyle='#c7bba8';for(let i=0;i<7;i++){const a=i*1.7+seed,r=9+raw*17;ctx.fillRect(cx+Math.cos(a)*r,cy+Math.sin(a)*r*.4,2.5,1.6)}}
+  if(type==='snowman'){ctx.globalAlpha=.7*contact;ctx.strokeStyle='#fff';ctx.lineWidth=1.4;for(let i=0;i<6;i++){const a=i*1.05+seed;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+Math.cos(a)*18,cy+Math.sin(a)*12);ctx.stroke()}}
   ctx.restore();
 }
 function drawHeart(x,y,scale,alpha=1){
@@ -1090,8 +1205,57 @@ ctx.globalAlpha=1;
   }
 }
 function loop(now){if(!playing||paused)return;let dt=Math.min(.04,(now-last)/1000||0);last=now;update(dt);if(playing){draw();raf=requestAnimationFrame(loop)}}
-window.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight',' '].includes(e.key))e.preventDefault();keys[e.key]=true;if(e.key===' ')jump();if(e.key==='Escape'||e.key==='p')togglePause()});window.addEventListener('keyup',e=>keys[e.key]=false);stage.addEventListener('pointerdown',e=>{if(e.target.closest('button')||!playing||paused)return;let r=stage.getBoundingClientRect();stage.setPointerCapture(e.pointerId);pointerStartX=e.clientX;pointerStartY=e.clientY;pointerMoved=false;dragActive=false;dragTargetX=Math.max(W*.195,Math.min(W*.805,e.clientX-r.left));});stage.addEventListener('pointermove',e=>{if(!playing||paused)return;if(Math.hypot(e.clientX-pointerStartX,e.clientY-pointerStartY)>9)pointerMoved=true;if(!pointerMoved)return;let r=stage.getBoundingClientRect();dragActive=true;dragTargetX=Math.max(W*.195,Math.min(W*.805,e.clientX-r.left));});stage.addEventListener('pointerup',e=>{if(playing&&!paused&&!pointerMoved&&!e.target.closest('button'))jump();dragActive=false;});['pointercancel','lostpointercapture'].forEach(ev=>stage.addEventListener(ev,()=>{dragActive=false}));$('left').onpointerdown=e=>{e.stopPropagation();dragActive=false;touchDir=-1};$('right').onpointerdown=e=>{e.stopPropagation();dragActive=false;touchDir=1};['left','right'].forEach(id=>{ $(id).onpointerup=$(id).onpointercancel=$(id).onpointerleave=()=>touchDir=0 });$('start').onclick=reset;$('how').onclick=help;
-function togglePause(){if(!playing)return;paused=!paused;$('pause').textContent=paused?'▶':'Ⅱ';if(paused){overlay.style.display='grid';overlay.innerHTML=`<div class="panel"><div class="eyebrow">Take a breath</div><h1>Run on<br><em>hold.</em></h1><p>${Math.floor(dist)} metres travelled · ${flags} flags collected</p><button class="primary" id="resume">Continue run</button><button class="primary secondary" id="quit">End this run</button></div>`;$('resume').onclick=()=>{paused=false;overlay.style.display='none';$('pause').textContent='Ⅱ';last=performance.now();raf=requestAnimationFrame(loop)};$('quit').onclick=end}else{overlay.style.display='none';last=performance.now();raf=requestAnimationFrame(loop)}}$('pause').onclick=togglePause;$('sound').onclick=()=>{sound=!sound;$('sound').style.opacity=sound?'1':'.35';$('sound').textContent=sound?'♬':'♩';if(sound){startMusic();if(audioCtx&&audioCtx.state==='suspended')audioCtx.resume()}else stopMusic()};
+
+let gearOverlay=document.getElementById('gearOverlay');
+if(!gearOverlay){
+  gearOverlay=document.createElement('div');
+  gearOverlay.id='gearOverlay';
+  gearOverlay.className='overlay';
+  gearOverlay.style.display='none';
+  gearOverlay.style.zIndex='50';
+  document.body.appendChild(gearOverlay);
+}
+function openGear(){
+  const wasPlaying=playing;
+  const wasPaused=paused;
+  if(wasPlaying&&!wasPaused){
+    paused=true;
+    cancelAnimationFrame(raf);
+  }
+  gearOverlay.style.display='grid';
+  const styleCards=gearStyles.map(s=>`<button type="button" class="gear-style ${outfitStyle===s.id?'selected':''}" data-style="${s.id}"><strong>${s.name}</strong><span>${s.desc}</span></button>`).join('');
+  const swatches=gearColors.map(c=>`<button type="button" class="gear-swatch ${outfitColor===c.name?'selected':''}" data-color="${c.name}" style="--swatch:${c.base}" aria-label="${c.name}" title="${c.name}"></button>`).join('');
+  gearOverlay.innerHTML=`<div class="gear-panel"><div class="gear-head"><div><div class="eyebrow">Make the mountain yours</div><h2>Gear & style</h2><p>Pick your layers. Your look follows you down the mountain.</p></div><button type="button" class="gear-close" id="gearClose" aria-label="Close">×</button></div><div class="gear-section">Clothing type</div><div class="gear-styles">${styleCards}</div><div class="gear-section">Jacket colour</div><div class="gear-colors">${swatches}</div><div class="gear-actions"><button type="button" class="primary" id="gearDone">Done</button></div></div>`;
+  const refreshSelection=()=>{
+    gearOverlay.querySelectorAll('[data-style]').forEach(btn=>btn.classList.toggle('selected',btn.dataset.style===outfitStyle));
+    gearOverlay.querySelectorAll('[data-color]').forEach(btn=>btn.classList.toggle('selected',btn.dataset.color===outfitColor));
+  };
+  gearOverlay.querySelectorAll('[data-style]').forEach(btn=>btn.addEventListener('click',()=>{
+    outfitStyle=btn.dataset.style;
+    try{localStorage.setItem('slope-outfit-style',outfitStyle)}catch(e){}
+    refreshSelection();
+  }));
+  gearOverlay.querySelectorAll('[data-color]').forEach(btn=>btn.addEventListener('click',()=>{
+    outfitColor=btn.dataset.color;
+    try{localStorage.setItem('slope-outfit-color',outfitColor)}catch(e){}
+    refreshSelection();
+  }));
+  const close=()=>{
+    gearOverlay.style.display='none';
+    if(wasPlaying&&!wasPaused&&playing){
+      paused=false;
+      $('pause').textContent='Ⅱ';
+      last=performance.now();
+      cancelAnimationFrame(raf);
+      raf=requestAnimationFrame(loop);
+    }
+  };
+  $('gearClose').addEventListener('click',close);
+  $('gearDone').addEventListener('click',close);
+}
+$('gear').onclick=openGear;
+window.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight',' '].includes(e.key))e.preventDefault();keys[e.key]=true;if(e.key===' ')jump();if(e.key==='Escape'||e.key==='p')togglePause()});window.addEventListener('keyup',e=>keys[e.key]=false);stage.addEventListener('pointerdown',e=>{if(e.target.closest('button')||!playing||paused)return;let r=stage.getBoundingClientRect();stage.setPointerCapture(e.pointerId);pointerStartX=e.clientX;pointerStartY=e.clientY;pointerMoved=false;dragActive=false;dragTargetX=Math.max(W*.195,Math.min(W*.805,e.clientX-r.left));});stage.addEventListener('pointermove',e=>{if(!playing||paused)return;if(Math.hypot(e.clientX-pointerStartX,e.clientY-pointerStartY)>9)pointerMoved=true;if(!pointerMoved)return;let r=stage.getBoundingClientRect();dragActive=true;dragTargetX=Math.max(W*.195,Math.min(W*.805,e.clientX-r.left));});stage.addEventListener('pointerup',e=>{if(playing&&!paused&&!pointerMoved&&!e.target.closest('button'))jump();dragActive=false;});['pointercancel','lostpointercapture'].forEach(ev=>stage.addEventListener(ev,()=>{dragActive=false}));$('left').onpointerdown=e=>{e.stopPropagation();dragActive=false;touchDir=-1};$('right').onpointerdown=e=>{e.stopPropagation();dragActive=false;touchDir=1};['left','right'].forEach(id=>{ $(id).onpointerup=$(id).onpointercancel=$(id).onpointerleave=()=>touchDir=0 });$('start').onclick=reset;$('how').onclick=help;$('titleGear').onclick=openGear;
+function togglePause(){if(!playing)return;paused=!paused;$('pause').textContent=paused?'▶':'Ⅱ';if(paused){overlay.style.display='grid';overlay.innerHTML=`<div class="panel"><div class="eyebrow">Take a breath</div><h1>Run on<br><em>hold.</em></h1><p>${Math.floor(dist)} metres travelled · ${flags} flags collected</p><button class="primary" id="resume">Continue run</button><button class="primary secondary" id="pauseGear">Gear & style</button><button class="primary secondary" id="quit">End this run</button></div>`;$('pauseGear').onclick=openGear;$('resume').onclick=()=>{paused=false;overlay.style.display='none';$('pause').textContent='Ⅱ';last=performance.now();raf=requestAnimationFrame(loop)};$('quit').onclick=end}else{overlay.style.display='none';last=performance.now();raf=requestAnimationFrame(loop)}}$('pause').onclick=togglePause;$('sound').onclick=()=>{sound=!sound;$('sound').style.opacity=sound?'1':'.35';$('sound').textContent=sound?'♬':'♩';if(sound){startMusic();if(audioCtx&&audioCtx.state==='suspended')audioCtx.resume()}else stopMusic()};
 // Keep the playfield visible behind overlays and render a calm title-screen scene.
 for(let i=0;i<13;i++)objects.push({x:25+Math.random()*(W-50),y:30+Math.random()*(H-60),type:'tree',size:14+Math.random()*8});startMusic();draw();
 })();
